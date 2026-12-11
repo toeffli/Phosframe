@@ -32,6 +32,7 @@ Kézikönyv: [magyar](docs/user-guide-hu.md) · [English](docs/user-guide-en.md)
 | [docs/06-utemterv.md](docs/06-utemterv.md) | Mérföldkövek |
 | [docs/07-installer-koncepcio.md](docs/07-installer-koncepcio.md) | Telepítő és terjesztés |
 | [docs/screenshots/](docs/screenshots/) | Képernyőképek |
+| [docs/audits/](docs/audits/) | Auditok, átnézések és tervek (archívum) |
 
 ## Fejlesztés
 

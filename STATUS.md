@@ -17,7 +17,7 @@ Utolsó frissítés: 2026-12-06
 | M8 – Integrációk | ✅ kész (0.9.0); nyomtató telepítése (UAC) és Outlook élőben nem futtatva |
 | M9 – Installer + kiadás | ✅ kész (1.0.0, javítás: 1.0.1). Saját tanúsítvánnyal aláírva. A gépszintű (UAC) telepítés, a nyomtató és az OCR-csomagok élő tesztje 2026-12-05-én 17/17 PASS (`scripts/test-admin.ps1`, 1.8.1) |
 | 1.1.0 – Automatikus útmutató | ✅ kész |
-| 2.0.2 – átállás SlipTöffről (társítás, beállítások, fájlnév), audit F-1…F-9 | ✅ kész; lásd `docs/testing.md` 2.0.2 |
+| 2.0.2 – **nyilvánosan kiadva** (github.com/toeffli/Phosframe, v2.0.2, 2026-12-11); átállás SlipTöffről (társítás, beállítások, fájlnév), audit F-1…F-9 | ✅ kész; lásd `docs/testing.md` 2.0.2 |
 | 2.0.1 – új ikon (Andor terve), GitHub-borító | ✅ kész; lásd `docs/testing.md` 2.0.1 |
 | 2.0.0 – átnevezés Phosframe-re (adatátvétel, régi program eltávolítása, régi fájltípusok olvasása) | ✅ kész; lásd `docs/testing.md` 2.0.0 |
 | 1.9.8 – képnézegető: sérült kép állapota, stabil smoke-tesztek (V-02, T-01) | ✅ kész; lásd `docs/testing.md` 1.9.8 |

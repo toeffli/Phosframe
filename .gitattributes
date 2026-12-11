@@ -7,3 +7,6 @@
 *.wav binary
 *.mp4 binary
 *.pfx binary
+*.rgba binary
+*.pdf binary
+*.docx binary
