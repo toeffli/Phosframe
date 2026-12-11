@@ -1,0 +1,12 @@
+[package]
+name = "phosframe-i18n"
+description = "Phosframe localization (Fluent)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+fluent-bundle.workspace = true
+unic-langid.workspace = true
+sys-locale.workspace = true

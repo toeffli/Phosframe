@@ -1,0 +1,12 @@
+[package]
+name = "phosframe-library"
+description = "Phosframe capture library: SQLite catalogue with full-text search"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rusqlite = { version = "0.43", features = ["bundled"] }
+image.workspace = true
+tracing.workspace = true

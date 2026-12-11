@@ -1,0 +1,2 @@
+# LF line endings everywhere; `cargo fmt --check` fails on a CRLF file.
+newline_style = "Unix"

@@ -1,0 +1,23 @@
+[package]
+name = "phosframe-doc"
+description = "Phosframe document model, raster renderer and .phosframe project format"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+emath = { version = "0.38", features = ["serde"] }
+ecolor = { version = "0.38", features = ["serde"] }
+image.workspace = true
+serde.workspace = true
+serde_json = "1"
+miniz_oxide = "0.8"
+base64 = "0.22"
+windows.workspace = true
+tiny-skia = "0.12"
+ab_glyph = "0.2"
+epaint_default_fonts = "0.38"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+kamadak-exif = "0.6"
+png = "0.18"

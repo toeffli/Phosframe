@@ -1,0 +1,9 @@
+# One line-ending style for the whole tree (LF), so diffs show only real changes.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.exe binary
+*.zip binary
+*.wav binary
+*.mp4 binary
+*.pfx binary

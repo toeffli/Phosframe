@@ -1,0 +1,13 @@
+[package]
+name = "phosframe-capture"
+description = "Phosframe screen capture backend"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+xcap.workspace = true
+image.workspace = true
+windows = { workspace = true, features = ["Win32_Devices_Display"] }
+windows-capture = "2.0"

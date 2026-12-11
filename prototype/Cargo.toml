@@ -1,0 +1,30 @@
+[package]
+name = "sliptoff-prototype"
+version = "0.0.1"
+edition = "2024"
+description = "SlipTöff – vizuális UI-prototípus (tervezési fázis)"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[[bin]]
+name = "sliptoff-prototype"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["accesskit", "default_fonts", "wgpu", "glow"] }
+egui_dock = "0.23"
+xcap = "0.9"
+image = { version = "0.25", default-features = false, features = ["png"] }
+arboard = { version = "3.7", default-features = false, features = ["image-data"] }
+fluent-bundle = "0.16"
+unic-langid = "0.9"
+sys-locale = "0.3"
+rfd = "0.18"
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_System_SystemInformation"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

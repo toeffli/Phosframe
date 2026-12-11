@@ -1,0 +1,18 @@
+[package]
+name = "phosframe-editor"
+description = "Phosframe object-based image editor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+eframe.workspace = true
+image.workspace = true
+fluent-bundle.workspace = true
+phosframe-ui.workspace = true
+phosframe-i18n.workspace = true
+phosframe-doc.workspace = true
+arboard.workspace = true
+rfd.workspace = true
+phosframe-vision.workspace = true

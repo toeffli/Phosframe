@@ -1,0 +1,25 @@
+﻿Anleitung – SlipTest window
+Test Ltd.
+
+Schritte: 3
+============================================================
+
+1. [15:39:32] Linksklick
+   Anwendung / Fenster: powershell.exe – SlipTest window
+   Element: „SlipTest OK” (Schaltfläche)
+   Bildschirmposition: 1169, 638
+   Schritttext: Im Fenster „SlipTest window“: Klicken Sie auf die Schaltfläche „SlipTest OK“.
+
+2. [15:39:34] Linksklick
+   Anwendung / Fenster: powershell.exe – SlipTest window
+   Element: „Name” (Eingabefeld)
+   Bildschirmposition: 1131, 718
+   Eingabe: „Anna” + Enter
+   Schritttext: Klicken Sie in das Feld „Name“. Geben Sie „Anna“ ein. Drücken Sie anschließend die Eingabetaste.
+
+3. [15:39:36] Tasten: Down×2
+   Anwendung / Fenster: powershell.exe – SlipTest window
+   Schritttext: Drücken Sie Pfeil nach unten (2×).
+
+------------------------------------------------------------
+Erstellt mit SlipTöff

@@ -1,0 +1,38 @@
+[package]
+name = "phosframe-setup"
+description = "Phosframe installer and uninstaller"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "phosframe-setup"
+path = "src/main.rs"
+
+[dependencies]
+eframe.workspace = true
+rfd.workspace = true
+phosframe-ui.workspace = true
+phosframe-i18n.workspace = true
+fluent-bundle.workspace = true
+zip = { version = "9", default-features = false, features = ["deflate"] }
+sha2 = "0.10"
+serde.workspace = true
+serde_json = "1"
+windows = { workspace = true, features = [
+    "Win32_System_Registry",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_System_Com",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_Storage_FileSystem",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[build-dependencies]
+embed-resource = "3"
+
+[dev-dependencies]
+phosframe-doc = { path = "../phosframe-doc" }
